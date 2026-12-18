@@ -1,0 +1,257 @@
+@media (min-width: 700px) and (min-height: 790px) {
+  .auth.entry {
+    padding-top: 128px;
+  }
+}
+.auth .create .warning {
+  font-size: 11.5px;
+  letter-spacing: -0.15px;
+}
+.auth .backdrop {
+  inset: 0;
+  margin: auto;
+  width: min(100%, 1440px);
+  height: min(100%, 960px);
+  padding-top: min(14vh, 134px);
+  opacity: 0.17;
+  filter: blur(6px);
+  pointer-events: none;
+}
+.auth.entry .backdrop {
+  filter: blur(1.5px);
+}
+.auth .backdrop h1 {
+  margin: 14px auto;
+  line-height: 1.12;
+  color: #18181b;
+}
+.auth .backdrop div {
+  width: 69.45%;
+  left: 15.28%;
+  top: 45%;
+  height: 48%;
+  background: #999;
+}
+.auth .card {
+  box-shadow:
+    0 8px 16px #0000000d,
+    0 2px 5px #00000008;
+}
+.auth .card:not(.start, .profile) > label {
+  display: block;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 450;
+}
+.auth .card:not(.start, .profile) > button:first-child {
+  color: #797981;
+  min-height: 18px;
+  margin-bottom: 24px;
+}
+.auth .card:not(.start, .profile) > p {
+  color: #55545b;
+  margin: 8px 0 0;
+  line-height: 22px;
+}
+.auth .secret,
+.auth .digits {
+  margin-top: 24px;
+}
+.auth .secret input:not([hidden]),
+.auth #identifier {
+  border-radius: 7px;
+}
+.auth .card button:not(.plain, .light) {
+  border-radius: 8px;
+}
+.auth .identity {
+  margin: 0 0 26px;
+}
+.auth .card button.plain {
+  font-weight: 500;
+}
+.auth .card .row label {
+  font-weight: 550;
+}
+.auth .card:not(.profile) input:focus {
+  outline: 1px solid #898992;
+}
+.auth .card input[aria-invalid="true"],
+.auth .avatar.invalid {
+  border: 1px solid #d73939;
+  outline: none;
+}
+.auth .card .warning {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  color: #be3333;
+  font-size: 12px;
+  margin: 10px 0 0;
+  line-height: 18px;
+}
+.warning svg {
+  width: 14px;
+  color: #67676c;
+}
+.auth .start .warning,
+.auth .otp .warning {
+  margin-top: 22px;
+}
+.digits {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+}
+.auth .digits input:not([hidden]) {
+  width: min(16%, 56px);
+  padding: 0;
+  text-align: center;
+  margin: 0;
+  font-size: 20px;
+}
+.digits input[aria-invalid="true"] {
+  color: #bd3636;
+}
+.resend,
+.hint {
+  font-size: 12px;
+  color: #73737c;
+  line-height: 16px;
+  margin: 12px 0 0;
+}
+.resend {
+  text-align: center;
+  margin-top: 24px;
+}
+.resend button.plain,
+.hint button.plain {
+  display: inline;
+  color: #25242b;
+  min-height: 0;
+  font-size: inherit;
+}
+.auth .sent .hint {
+  margin-top: 24px;
+}
+.auth .profile {
+  padding: 48px 40px;
+  border-radius: 14px;
+}
+.auth .profile h1 {
+  letter-spacing: -0.5px;
+}
+.auth .profile p {
+  font-size: 14px;
+  margin: 20px auto;
+}
+.auth .profile label:not(.avatar) {
+  font-weight: 450;
+  flex: 1;
+  min-width: 0;
+}
+.auth .profile .row {
+  margin-top: 8px;
+  flex-wrap: nowrap;
+}
+.auth .profile > p:last-of-type {
+  font-size: 12px;
+  margin: 24px 0 0;
+}
+.auth .profile button.replace {
+  margin: 10px auto 0;
+  font-size: 13px;
+  text-decoration: underline;
+}
+.auth .profile button.purple {
+  background: #5930ff;
+  color: white;
+}
+.suggest {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 12px;
+  margin-top: 6px;
+}
+.suggest button.plain {
+  background: #f6f6f6;
+  padding: 2px 8px;
+  border-radius: 14px;
+}
+.crop.overlay {
+  background: #ffffff26;
+  backdrop-filter: blur(6px);
+  grid-template-columns: 100%;
+}
+.crop .panel {
+  padding: 32px;
+  box-shadow: 0 14px 42px #0002;
+  margin: auto;
+}
+.crop .panel h2 {
+  font-size: 22px;
+}
+.crop .panel .row {
+  margin: 18px 0 0;
+}
+.crop .panel .row:last-child button {
+  margin: 0;
+  justify-content: center;
+  flex: 1;
+}
+.crop .panel .row:last-child button:last-child {
+  flex: 1.25;
+}
+.crop .panel input[type="range"] {
+  margin: 0;
+  padding: 0;
+  height: 24px;
+  accent-color: #aaa;
+}
+.photoStage {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1;
+  background: #f2f1ed;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+  touch-action: none;
+  cursor: move;
+}
+.photoStage img {
+  position: absolute;
+  border-radius: 0;
+  pointer-events: none;
+}
+.photoStage i {
+  width: 74.47%;
+  aspect-ratio: 1;
+  position: absolute;
+  border: 2px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 0 200px #0003;
+}
+@media (max-width: 550px) {
+  .auth .profile,
+  .crop .panel {
+    padding: 26px 18px;
+  }
+  .suggest {
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+  .auth .card .row label {
+    font-size: 13px;
+  }
+  .auth .digits input:not([hidden]) {
+    height: 44px;
+  }
+  .auth .card .row button {
+    font-size: 13px;
+  }
+}

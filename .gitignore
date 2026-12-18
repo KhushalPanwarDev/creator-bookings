@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.cursor/
+.vercel/
+.env*
+*.log
+DESIGN-REVIEW.md

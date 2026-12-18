@@ -1,0 +1,734 @@
+body .overlay {
+  background: #13131c66;
+  grid-template-columns: 100%;
+}
+body .toast {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  bottom: 36px;
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 95%;
+  background: #209a68;
+  color: white;
+  border-radius: 12px;
+  padding: 9px 16px;
+  min-height: 42px;
+  pointer-events: auto;
+  font-size: 13px;
+}
+body .toast button {
+  color: white;
+}
+.workspace.managed header {
+  min-height: 53px;
+}
+.workspace.managed header,
+.workspace.schedule header {
+  margin: 0 0 24px;
+}
+.workspace.managed h1,
+.workspace.schedule h1 {
+  font-size: 24px;
+}
+.workspace.managed header p,
+.workspace.schedule header p {
+  margin-top: 4px;
+  line-height: 18px;
+}
+.workspace.managed header button,
+.workspace.schedule header button {
+  height: 40px;
+}
+.workspace.managed .stats {
+  gap: 24px;
+  margin-bottom: 38px;
+  padding-bottom: 22px;
+}
+.workspace.managed .stats section {
+  margin: 0;
+  padding: 10px;
+  min-height: 136px;
+}
+.managed .stats section > div {
+  padding: 8px;
+  height: 64px;
+}
+.managed .stats section p {
+  margin-top: 20px;
+}
+.managed .dashboard {
+  grid-template-columns: minmax(0, 1fr) 340px;
+}
+.managed .dashboard .right {
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+.managed .dashboard section:not(.list) > .row:last-child > .row {
+  margin-right: 0;
+}
+.managed .dashboard section:not(.list) {
+  min-height: 170px;
+  margin: 14px 0;
+  padding: 20px;
+}
+.managed .dashboard section:not(.list) > .row:first-child {
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 12px;
+}
+.managed .dashboard section b {
+  font-size: 15px;
+}
+.managed .dashboard section em {
+  width: 24px;
+  height: 24px;
+}
+.managed .dashboard section:not(.list) p {
+  font-size: 13px;
+  margin: 6px 0 0;
+}
+.managed .dashboard section:not(.list) > p {
+  margin: 10px 0 14px;
+  color: #303039;
+}
+.managed .dashboard section button {
+  font-size: 13px;
+  min-height: 34px;
+}
+.managed .dashboard section svg {
+  width: 14px;
+}
+.managed .dashboard .list > .row {
+  min-height: 86px;
+  padding: 14px 0;
+  gap: 14px;
+}
+.managed .dashboard .list .date {
+  width: 56px;
+  height: 55px;
+  padding: 7px;
+  font-size: 10px;
+}
+.managed .dashboard .list .date h3 {
+  font-size: 18px;
+}
+.managed .dashboard .list p {
+  margin-top: 4px;
+  font-size: 13px;
+}
+.managed .dashboard > div > small {
+  display: block;
+  margin: 24px 0 15px;
+}
+.counter,
+.drawer mark {
+  font-size: 12px;
+  padding: 5px 9px;
+  border-radius: 16px;
+}
+.counter.ready {
+  background: #e4f9ef;
+  color: #218464;
+}
+.counter.live {
+  color: #d64c51;
+  background: #ffefef;
+}
+.managed .dashboard .next {
+  padding: 20px;
+  border-radius: 16px;
+}
+.managed .dashboard .next > .row {
+  margin: 0;
+  font-size: 15px;
+}
+.managed .dashboard .next > .row + .row {
+  margin: 12px 0;
+  justify-content: flex-start;
+}
+.managed .next small:first-child,
+.managed .next em {
+  background: #ffffff12;
+  color: white;
+}
+.managed .next small:first-child {
+  border-radius: 16px;
+  padding: 5px 10px;
+}
+.managed .dashboard .next p {
+  font-size: 12px;
+  margin: 4px 0 0;
+}
+.managed .dashboard .next > p {
+  margin-top: 12px;
+  font-size: 11px;
+  color: #a2a0ab;
+}
+.managed .next button.full {
+  height: 34px;
+  min-height: 34px;
+  margin: 0;
+  padding: 0;
+}
+.managed .next button:disabled {
+  background: #ffffff15;
+  color: white;
+}
+.managed .next.live button,
+body button.danger,
+.managed .counter.live + button {
+  background: #d84649;
+  color: white;
+  border: 0;
+}
+.managed .next + button {
+  font-size: 13px;
+  text-align: left;
+  padding: 13px;
+}
+body .drawer {
+  position: absolute;
+  right: 0;
+  top: 0;
+  background: white;
+  width: min(500px, 100%);
+  min-height: 100%;
+  border-radius: 16px 0 0 16px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  gap: 20px;
+}
+.drawer > div {
+  display: flex;
+  gap: 14px;
+  font-size: 13px;
+  color: #63636d;
+  justify-content: flex-start;
+}
+.drawer > div:first-child {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 24px;
+  align-items: flex-start;
+}
+.drawer > div > svg {
+  width: 28px;
+  height: 28px;
+  padding: 6px;
+  background: var(--soft);
+  border-radius: 8px;
+}
+.drawer p {
+  margin: 5px 0 0;
+  font-size: 12px;
+}
+.drawer h3 {
+  margin: 3px 0;
+  color: var(--ink);
+  font-size: 15px;
+}
+.drawer mark {
+  display: inline-block;
+}
+.drawer > div.note {
+  display: block;
+  background: var(--soft);
+  border-radius: 12px;
+  padding: 16px;
+}
+.drawer .note p {
+  color: var(--ink);
+  font-size: 14px;
+}
+.drawer > div:last-child {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  margin-top: auto;
+  justify-content: flex-end;
+}
+.drawer button.light {
+  color: #d84649;
+  border-color: #dc7272;
+}
+body .decline,
+body .calendar {
+  width: min(560px, 100%);
+  border-radius: 16px;
+  margin: 0;
+}
+body .decline > .row:first-child,
+body .calendar > .row:first-child {
+  margin: 0;
+}
+.decline p,
+.calendar p {
+  margin: 3px 0 15px;
+  font-size: 13px;
+}
+.choices {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 10px 0 18px;
+}
+.choices button {
+  border-radius: 20px;
+  font-size: 13px;
+  padding: 0 12px;
+  min-height: 32px;
+}
+.decline textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 92px;
+  padding: 12px 12px 24px;
+  font: inherit;
+  border: 1px solid #555;
+  border-radius: 10px;
+}
+.decline > small {
+  display: block;
+  text-align: right;
+  margin: -24px 14px 22px;
+  position: relative;
+}
+.decline label + p {
+  margin-left: 32px;
+  font-size: 12px;
+}
+.decline .row:last-child,
+.calendar .row:last-child,
+.copyBox .row:last-child {
+  margin-top: 18px;
+  justify-content: flex-end;
+}
+body .callAlert {
+  position: fixed;
+  right: 24px;
+  top: 24px;
+  z-index: 5;
+  background: white;
+  box-shadow: 0 10px 30px #0003;
+  padding: 16px;
+  width: min(360px, 94vw);
+}
+.callAlert .row:first-child {
+  align-items: flex-start;
+}
+.callAlert p {
+  margin: 4px 0 14px;
+  font-size: 12px;
+}
+.callAlert .row:last-child button,
+.leave .row button {
+  flex: 1;
+  font-size: 13px;
+}
+.home > div {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.home section {
+  height: 110px;
+}
+.home section:nth-child(n + 5) {
+  grid-column: span 2;
+  height: 430px;
+}
+.home i {
+  display: block;
+  width: 65%;
+  height: 10px;
+  background: #e4e4e7;
+  border-radius: 8px;
+  margin-bottom: 14px;
+}
+.home i:nth-child(even) {
+  width: 40%;
+}
+.schedule .switcher {
+  display: flex;
+  gap: 18px;
+  margin: -4px 0 16px;
+}
+.schedule .switcher button {
+  font-size: 13px;
+  border-radius: 18px;
+  min-height: 32px;
+}
+.workspace.schedule header {
+  margin-top: 20px;
+}
+.schedule .columns p {
+  font-size: 13px;
+  line-height: 18px;
+}
+.schedule .columns > div:first-child > section {
+  padding: 24px;
+}
+.schedule .day {
+  position: relative;
+  min-height: 58px;
+}
+.schedule .day label {
+  width: 146px;
+}
+.schedule .day > button.light {
+  padding: 5px 10px;
+  font-size: 14px;
+}
+.schedule .day > .plain {
+  font-size: 12px;
+  padding-right: 0;
+}
+.schedule .notice {
+  padding: 12px;
+  line-height: 17px;
+}
+.schedule .row.notice {
+  justify-content: flex-start;
+  padding: 10px;
+}
+.schedule .row.notice button {
+  margin-left: auto;
+}
+.schedule .notice small {
+  text-align: center;
+}
+.schedule .notice small b {
+  color: var(--ink);
+  font-size: 14px;
+}
+.schedule .columns label select {
+  padding: 6px;
+}
+.schedule .columns label.row {
+  margin: 14px 0;
+}
+.schedule .floating {
+  padding: 8px 10px 8px 18px;
+  font-size: 11px;
+}
+.schedule .floating b {
+  font-size: 13px;
+}
+.schedule .floating button {
+  min-height: 34px;
+  font-size: 13px;
+}
+.schedule .copyBox,
+.slot .times {
+  position: absolute;
+  right: 12px;
+  top: 90%;
+  width: 278px;
+  z-index: 3;
+  background: white;
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 28px #0002;
+  border-radius: 12px;
+  padding: 16px;
+}
+.schedule .copyBox label {
+  display: block;
+  width: 100%;
+  font-size: 13px;
+  margin: 16px 0;
+  font-weight: 450;
+}
+.schedule .copyBox small {
+  float: right;
+}
+.schedule .copyBox p {
+  font-size: 12px;
+  margin: 8px 0;
+}
+.schedule .slot {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding: 5px;
+  border-radius: 8px;
+  background: #f5f4f1;
+  position: relative;
+}
+.slot > div {
+  position: relative;
+}
+.slot > button,
+.slot > div > button {
+  padding: 4px 6px !important;
+  font-size: 12px !important;
+}
+.slot .times {
+  left: 0;
+  width: 184px;
+  max-height: 246px;
+  overflow: auto;
+  padding: 6px;
+  top: 110%;
+}
+.slot .times button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: white;
+  color: var(--ink);
+}
+.slot .times button:hover,
+.slot .times .chosen {
+  background: #f4f3f1;
+}
+.slot .times button:disabled {
+  color: #ccc;
+}
+.slot small[role="alert"] {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  color: #b73737;
+  z-index: 2;
+}
+.schedule .calendar section {
+  padding: 14px;
+}
+.calendar .grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  row-gap: 4px;
+  margin: 12px 0;
+}
+.calendar .grid button {
+  padding: 0;
+  border-radius: 5px;
+  font-size: 13px;
+  min-height: 36px;
+}
+.calendar .grid button:disabled {
+  color: #d1d1d1;
+}
+.calendar button.middle {
+  background: #eeedf2;
+  color: var(--ink);
+  border-radius: 0;
+}
+.calendar .clash {
+  padding: 14px;
+  border-radius: 10px;
+  background: #fff5e6;
+  color: #925923;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.calendar .clash p {
+  margin: 7px 0;
+}
+.schedule .leave {
+  padding: 24px;
+  border-radius: 16px;
+}
+.schedule .leave h2 {
+  font-size: 18px;
+}
+.schedule .leave > button {
+  margin: 10px 0 0;
+  font-size: 13px;
+}
+@media (min-width: 1081px) {
+  .workspace.managed {
+    padding: 32px 40px 100px 36px;
+  }
+  .workspace.intro {
+    padding-top: 40px;
+  }
+  .workspace.intro .hero {
+    padding-block: 52px;
+  }
+  .workspace.intro .hero p {
+    letter-spacing: -0.3px;
+  }
+  .workspace.intro .hero h2 {
+    letter-spacing: -0.6px;
+  }
+  .workspace.intro .steps p {
+    font-size: 13px;
+  }
+}
+@media (max-width: 900px) {
+  .managed .dashboard {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .workspace.managed .stats {
+    gap: 8px;
+  }
+  .schedule .day label {
+    width: 100%;
+  }
+  .schedule .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  body .drawer {
+    padding: 20px;
+  }
+  .managed .dashboard section:not(.list) {
+    padding: 12px;
+  }
+  .managed .dashboard .list > .row {
+    gap: 8px;
+  }
+  .managed .dashboard .list .plain {
+    max-width: 65%;
+  }
+  .workspace.managed .stats section {
+    min-height: 110px;
+  }
+  .schedule .columns > div:first-child > section {
+    padding: 12px;
+  }
+  .schedule .copyBox {
+    right: 0;
+    max-width: 100%;
+  }
+  .slot .times {
+    width: 135px;
+  }
+  .schedule .slot {
+    gap: 2px;
+  }
+  .calendar .grid button {
+    min-height: 30px;
+  }
+  .callAlert {
+    right: 3vw !important;
+  }
+  .schedule .day > button.light {
+    font-size: 12px;
+  }
+  .schedule .leave .row {
+    flex-wrap: nowrap;
+  }
+  .home > div {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.totals {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+.managed .dashboard .totals section:not(.list) {
+  margin: 0;
+  min-height: 124px;
+  padding: 14px;
+  font-size: 13px;
+}
+.totals section:last-child {
+  grid-column: 1/-1;
+}
+.totals h2 {
+  margin: 14px 0 8px;
+  font-size: 24px;
+}
+.managed .dashboard .next > p {
+  font-size: 10.8px;
+}
+body:has(.overlay) {
+  overflow: hidden;
+}
+body:has(.overlay) .toast {
+  display: none;
+}
+@media (min-width: 1280px) {
+  .workspace.schedule {
+    position: relative;
+    padding-top: 24px;
+  }
+  .schedule .switcher {
+    position: absolute;
+    right: 40px;
+    top: 19px;
+  }
+  .schedule .columns > div:first-child section > p {
+    margin-bottom: 8px;
+  }
+  .schedule .columns > div:first-child section {
+    padding-bottom: 20px;
+  }
+}
+@media (max-width: 600px) {
+  .workspace.managed .dashboard .list > .row {
+    display: grid;
+    grid-template-columns: 48px 1fr auto auto;
+  }
+  .managed .dashboard .list > .row > .plain {
+    max-width: 100%;
+  }
+  .managed .dashboard .list > .row .date {
+    width: 46px;
+  }
+  .managed .dashboard .list .counter {
+    grid-column: 2/5;
+    grid-row: 2;
+    width: max-content;
+  }
+  .managed .dashboard .list .row button:not(.plain) {
+    padding: 4px 8px;
+  }
+  .managed .dashboard .list p {
+    font-size: 11px;
+  }
+  .managed .dashboard .list b {
+    font-size: 13px;
+  }
+  .schedule .floating {
+    max-width: 94vw;
+  }
+  .schedule .floating div {
+    max-width: 32vw;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (min-width: 1280px) {
+  .workspace.intro {
+    padding-top: 29px;
+  }
+  .workspace.intro .hero {
+    padding-block: 49px;
+  }
+  .workspace.intro .steps > div > div {
+    padding-block: 25px;
+  }
+  .workspace.intro .steps p {
+    letter-spacing: -0.2px;
+    margin-bottom: 12px;
+  }
+  .workspace.intro .steps button {
+    font-size: 13px;
+    min-height: 34px;
+  }
+  .workspace.schedule header {
+    margin-top: 25px;
+  }
+  .workspace.schedule .columns > div:first-child section {
+    padding-bottom: 24px;
+  }
+  .workspace.managed header {
+    min-height: 55px;
+  }
+  .managed .dashboard section:not(.list) {
+    margin-top: 15px;
+  }
+}

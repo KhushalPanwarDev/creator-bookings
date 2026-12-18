@@ -1,0 +1,6 @@
+.cursor/
+DESIGN-REVIEW.md
+.env*
+*.log
+node_modules/
+dist/
